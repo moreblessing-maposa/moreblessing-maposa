@@ -45,7 +45,7 @@
 </p>
 <p>
   <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/grillos"><img src="assets/card-grillos.svg" width="49%" alt="GrillOS: point of sale and operations system for a food-truck business. Delivered."></a>
-  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/car-wash-os"><img src="assets/card-car-wash-os.svg" width="49%" alt="Car Wash OS: service and operations site for a Harare car wash. Delivered."></a>
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/car-wash-os"><img src="assets/card-car-wash-os.svg" width="49%" alt="Car Wash OS: wash POS, shop POS, finance and receipt history for a Harare car wash. Delivered."></a>
 </p>
 
 <br>
@@ -55,7 +55,7 @@
   <img src="assets/title-4-light.svg" width="100%" alt="04 More projects: more from the workshop. Additional tools, experiments and business systems.">
 </picture>
 
-<a href="https://moreblessing-maposa.vercel.app"><img src="assets/more-work.svg" width="100%" alt="More projects. Also shipped: Mor Media OS, Premium and Cash Reconciliation (live systems); BuildCore, Business Websites and Platforms (delivered); Discover OS (prototype). In development: Workbook Studio, CoverPro, MorCareer, Stand OS, DevFlow."></a>
+<a href="https://moreblessing-maposa.vercel.app"><img src="assets/more-work.svg" width="100%" alt="More projects. Also shipped: Mor Media OS, Premium and Cash Reconciliation (live systems); Business Websites and Platforms (delivered); BuildCore and Discover OS (prototype). In development: Workbook Studio, CoverPro, MorCareer, Stand OS, DevFlow."></a>
 
 <p><a href="https://moreblessing-maposa.vercel.app"><img src="assets/link-writeups.svg" height="28" alt="Full write-ups on the portfolio"></a></p>
 
