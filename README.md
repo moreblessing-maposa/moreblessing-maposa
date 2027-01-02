@@ -55,9 +55,22 @@
   <img src="assets/title-4-light.svg" width="100%" alt="04 More projects: more from the workshop. Additional tools, experiments and business systems.">
 </picture>
 
-<a href="https://moreblessing-maposa.vercel.app"><img src="assets/more-work.svg" width="100%" alt="More projects. Also shipped: Mor Media OS, Premium and Cash Reconciliation (live systems); Business Websites and Platforms (delivered); BuildCore and Discover OS (prototype). In development: Workbook Studio, CoverPro, MorCareer, Stand OS, DevFlow."></a>
+<a href="https://github.com/moreblessing-maposa/case-studies"><img src="assets/more-work.svg" width="100%" alt="More projects. Also shipped: Mor Media OS and Premium and Cash Reconciliation (live systems); Business Websites and Platforms (delivered); BuildCore (proof of concept); Discover OS (prototype). In development: Workbook Studio, CoverPro, MorCareer, Stand OS, DevFlow."></a>
 
-<p><a href="https://moreblessing-maposa.vercel.app"><img src="assets/link-writeups.svg" height="28" alt="Full write-ups on the portfolio"></a></p>
+<p>
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/mor-media-os">Mor Media OS</a> ·
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/premium-cash-reconciliation">Premium and Cash Reconciliation</a> ·
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/buildcore">BuildCore</a> ·
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/business-websites-digital-platforms">Business Websites and Platforms</a> ·
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/discover-os">Discover OS</a><br>
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/workbook-studio">Workbook Studio</a> ·
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/coverpro">CoverPro</a> ·
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/morcareer">MorCareer</a> ·
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/stand-os">Stand OS</a> ·
+  <a href="https://github.com/moreblessing-maposa/case-studies/tree/main/devflow">DevFlow</a>
+</p>
+
+<p><a href="https://github.com/moreblessing-maposa/case-studies"><img src="assets/link-writeups.svg" height="28" alt="Full write-ups on GitHub"></a></p>
 
 <br>
 
